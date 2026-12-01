@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="deprecated.md">Deprecated picks (previous rotation)</a>
+  <a href="deprecated.md">Deprecated picks (previous rotation)</a> · <a href="LOW-LATENCY-APPLICABILITY.md">Low-latency guide applicability (this rig)</a>
 </p>
 
 ---
